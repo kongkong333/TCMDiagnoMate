@@ -2,6 +2,7 @@ import chromadb
 import json
 import os
 from tqdm import tqdm
+import numpy
 
 def build_from_json_files(json_dir):
     # 创建客户端和集合
